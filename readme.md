@@ -253,9 +253,9 @@ This project is licensed under the MIT License - see the [LICENSE](LICENSE) file
 
 ## 📞 Support
 
-- **Issues**: Report bugs via [GitHub Issues](https://github.com/yourusername/pvs-radar/issues)
-- **Discussions**: Use [GitHub Discussions](https://github.com/yourusername/pvs-radar/discussions) for questions
-- **Documentation**: Check the [Wiki](https://github.com/yourusername/pvs-radar/wiki) for detailed guides
+- **Issues**: Report bugs via [GitHub Issues](https://github.com/MathiasK-SVA/pvs-radar/issues)
+- **Discussions**: Use [GitHub Discussions](https://github.com/MathiasK-SVA/pvs-radar/discussions) for questions
+- **Documentation**: Check the [Wiki](https://github.com/MathiasK-SVA/pvs-radar/wiki) for detailed guides
 
 ---
 
