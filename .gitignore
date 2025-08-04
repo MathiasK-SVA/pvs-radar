@@ -1,0 +1,184 @@
+# PowerShell specific ignores
+*.ps1~
+*.psm1~
+*.psd1~
+*.ps1xml~
+
+# PowerShell execution policy files
+ExecutionPolicy.ps1
+
+# PowerShell profile files (may contain sensitive info)
+profile.ps1
+Microsoft.PowerShell_profile.ps1
+Microsoft.PowerShellISE_profile.ps1
+
+# PowerShell session state
+*.pssc
+*.psrc
+
+# PowerShell DSC
+*.mof
+*.mof.checksum
+
+# PowerShell module cache
+**/Modules/**/
+PSGetModuleInfo.xml
+
+# PowerShell package management
+packages/
+**/packages.config
+
+# PowerShell Gallery downloads
+*.nupkg
+
+# Temporary files
+*.tmp
+*.temp
+*~
+~$*
+
+# Log files
+*.log
+*.log.*
+logs/
+Logs/
+
+# Backup files
+*.bak
+*.backup
+*.old
+
+# Windows system files
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+
+# Windows shortcuts
+*.lnk
+
+# Output files
+*.out
+*.output
+results/
+output/
+
+# Credentials and secrets
+*.credential
+*.cred
+credentials.ps1
+secrets.ps1
+.env
+.env.local
+.env.*.local
+
+# Test results
+TestResults/
+test-results/
+*.trx
+*.coverage
+
+# PowerShell ISE
+*.ps1.bak
+
+# Visual Studio Code
+.vscode/
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# JetBrains IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+
+# Sublime Text
+*.sublime-project
+*.sublime-workspace
+
+# Atom
+.atom/
+
+# Vim
+*.swp
+*.swo
+*~
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Linux
+*~
+
+# Windows PowerShell transcript files
+PowerShell_transcript.*
+
+# AI Agents and Tools
+# Claude Code (Anthropic)
+CLAUDE.md
+CLAUDE.md.bak
+.claude/
+claude-*
+.claude-*
+
+# GitHub Copilot
+.copilot/
+copilot-*
+.copilot-*
+
+# Google Gemini
+.gemini/
+gemini-*
+.gemini-*
+
+# OpenAI Codex/ChatGPT
+.openai/
+openai-*
+.openai-*
+
+# Cursor AI
+.cursor/
+cursor-*
+.cursor-*
+
+# Tabnine
+.tabnine/
+tabnine-*
+.tabnine-*
+
+# Codeium
+.codeium/
+codeium-*
+.codeium-*
+
+# General AI chat exports and conversations
+ai-chat-*.txt
+ai-chat-*.json
+ai-conversation-*
+chat-export-*
+conversation-*
+
+# AI-generated temporary files
+ai-temp-*
+*-ai-generated.*
+*.ai-temp
+
+# Project specific
+# Configuration files that might contain sensitive data
+config.json
+settings.json
+appsettings.json
+local.settings.json
+
+# Generated documentation (if auto-generated)
+docs/generated/
+documentation/auto/
+
+# Performance and profiling data
+*.prof
+*.trace
+profile-*
